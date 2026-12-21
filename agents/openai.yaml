@@ -1,7 +1,7 @@
 interface:
-  display_name: 华大教育品牌视觉设计 V2
+  display_name: bgi-college-design
   short_description: 按华大教育品牌规范和历史案例，制作多风格海报、封面及展板并审稿
-  default_prompt: 用 $huada-education-design 为华大教育开放日设计一张面向学生和家长的竖版招募海报。
+  default_prompt: 用 $bgi-college-design 为华大教育开放日设计一张面向学生和家长的竖版招募海报。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
